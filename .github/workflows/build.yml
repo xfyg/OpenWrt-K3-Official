@@ -1,8 +1,10 @@
 
 name: OpenWrt K3 Official Build
 
-on:
+
+'on':
   workflow_dispatch:
+
 
 permissions:
   contents: read
